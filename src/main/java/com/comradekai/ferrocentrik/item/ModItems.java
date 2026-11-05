@@ -16,6 +16,8 @@ public class ModItems {
             () -> new Item(new Item.Properties()));
     public static final DeferredHolder<Item, Item> CAST_IRON_SHEET = ITEMS.register("cast_iron_sheet",
             () -> new Item(new Item.Properties()));
+    public static final DeferredHolder<Item, Item> SLAG = ITEMS.register("slag",
+            () -> new Item(new Item.Properties()));
 
     // Sequenced Assembly
     public static final DeferredHolder<Item, Item>

@@ -1,9 +1,8 @@
 ### Items
 - Electrical Component
-- Redstone Power Cell
 - Radio Circuit
 - Hammer
-- Slag
+- ~~Slag~~
 - Aluminum Ore (Crushed Product)
 - Aluminum Sheet
 
@@ -33,8 +32,7 @@
 - Red Mud -> Concrete/Asphalt
 
 ### Metallurgy
-- Crucible
+- Ladle (Multiblock?)
 - Runners
 - Ingot Mould
-- Block Mould
 - Sheet Mould
